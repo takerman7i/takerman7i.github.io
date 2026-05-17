@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="yusuke taniguchi のポートフォリオ。フルスタックエンジニア。Web アプリ・iOS アプリを制作しています。">
+  <meta property="og:title" content="yusuke taniguchi">
+  <meta property="og:description" content="フルスタックエンジニア。Web アプリ・iOS アプリを制作しています。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://takerman7i.github.io/">
+  <link rel="canonical" href="https://takerman7i.github.io/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+  <title>yusuke taniguchi</title>
+</head>
+<body>
+
+  <header class="site-header" role="banner">
+    <div class="container">
+      <div class="site-header__inner">
+        <a href="/" class="monogram" aria-label="ホーム">YT.</a>
+        <nav class="site-nav" aria-label="サイトナビゲーション">
+          <a href="#works">works</a>
+          <a href="#stack">stack</a>
+          <a href="#contact">contact</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ── Hero ────────────────────────────────────────────── -->
+    <section class="hero" aria-labelledby="hero-name">
+      <div class="container">
+        <h1 id="hero-name" class="hero__name">yusuke taniguchi</h1>
+        <p class="hero__subtitle">Full-stack engineer · Web / iOS</p>
+        <p class="hero__bio">
+          AI 利用のワークフロー整備を勉強中のフルスタックエンジニアです。<br>
+          Web アプリ・iOS アプリを制作しています。
+        </p>
+      </div>
+    </section>
+
+    <!-- ── Works ───────────────────────────────────────────── -->
+    <section id="works" class="section" aria-labelledby="works-label">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="works-label" class="section-label">WORKS</h2>
+          <div class="section-rule" aria-hidden="true"></div>
+          <span class="section-count">01</span>
+        </div>
+
+        <div class="apps">
+          <!-- APPS:START -->
+          <article class="app-card">
+            <img
+              class="app-card__icon"
+              src="assets/icons/placeholder.svg"
+              alt="タラレバ アイコン"
+              width="56"
+              height="56"
+            >
+            <div class="app-card__body">
+              <h3 class="app-card__name">タラレバ（仮名）</h3>
+              <p class="app-card__desc">if-then 思考を可視化する iOS アプリ</p>
+              <div class="app-card__tags">
+                <span class="tag">iOS</span>
+                <span class="tag">Swift</span>
+              </div>
+            </div>
+          </article>
+          <!-- APPS:END -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Stack ───────────────────────────────────────────── -->
+    <section id="stack" class="section" aria-labelledby="stack-label">
+      <div class="container">
+        <div class="section-header section-header--simple">
+          <h2 id="stack-label" class="section-label">STACK</h2>
+          <div class="section-rule" aria-hidden="true"></div>
+        </div>
+
+        <div class="tags">
+          <span class="tag">Swift</span>
+          <span class="tag">Laravel</span>
+          <span class="tag">TypeScript</span>
+          <span class="tag">React</span>
+          <span class="tag">AWS</span>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ── Footer / Contact ─────────────────────────────────── -->
+  <footer id="contact" class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="site-footer__inner">
+        <span class="footer-copy">© 2026 yusuke taniguchi</span>
+        <nav class="footer-nav" aria-label="フッターナビゲーション">
+          <a href="https://github.com/takerman7i" target="_blank" rel="noopener noreferrer">github</a>
+          <a href="mailto:intograyworkman@gmail.com">mail</a>
+          <a href="privacy.html">privacy</a>
+          <a href="terms.html">terms</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
