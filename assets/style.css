@@ -202,6 +202,16 @@ img {
   border-radius: 6px;
   background: var(--paper-2);
   max-width: 440px;
+  color: inherit;
+  text-decoration: none;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.app-card:hover {
+  color: inherit;
+  text-decoration: none;
+  border-color: rgba(42, 36, 30, 0.4);
+  background: var(--paper);
 }
 
 .app-card__icon {
